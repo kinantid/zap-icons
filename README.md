@@ -14,7 +14,5 @@ These images are publicly accessible and can be used in Zapier automations, webh
 
 ### Template Migrator Image URL
 ```
-https://raw.githubusercontent.com/[your-username]/zap-icons/main/images/template-migrator.png
+https://raw.githubusercontent.com/kinantid/zap-icons/main/images/template-migrator.png
 ```
-
-Replace `[your-username]` with your actual GitHub username.
